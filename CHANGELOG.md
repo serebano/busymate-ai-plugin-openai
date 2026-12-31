@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 (unreleased)
+
+- New app icon in `assets/logo.png` and `assets/composer-icon.png`: the letters are centred and take 60 % of the width, the same as on every other platform.
+- Dark mode versions of both (`logoDark`, `composerIconDark`), included in the package.
+
 ## 1.1.1 (unreleased)
 
 Remediation of the 1.0.0 review ("Your plugin returns user-related data not disclosed in your privacy policy. Remove unnecessary fields or clearly disclose each category, including nested and debug data."):
