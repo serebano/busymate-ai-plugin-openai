@@ -1,10 +1,14 @@
 # Busymate AI plugin for ChatGPT
 
-Work your Busymate AI inbox, handoff requests and knowledge from ChatGPT or Codex.
+## What it is for
 
-The OpenAI plugin package for [Busymate AI](https://busymate.ai?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-plugin-openai). It lists Busymate AI in OpenAI's plugin directory on **ChatGPT and Codex**, connected to the Busymate AI MCP server at `https://busymate.ai/mcp/openai`, with two skills (inbox triage, knowledge answers).
+With this plugin, a business that uses Busymate AI works from ChatGPT or Codex: it reads its inbox, answers handoff requests and looks after its knowledge. You sign in with your Busymate AI account. It is in early access and not in OpenAI's directory yet.
 
-The plugin connects to `https://busymate.ai/mcp/openai`: the one Busymate AI server, served as the OpenAI app's strict projection (busymate-ai-src#3207). Any connection there, ChatGPT or Codex, is offered only the 14 app tools, and each returns only its allowlisted fields (`review/tools.json` → `dataReturned`), disclosed at https://busymate.ai/apps/privacy. `node scripts/scan-live.mjs` compares the live server with `review/tools.json`. Submission status: [docs/submission-checklist.md](docs/submission-checklist.md).
+## What is in it
+
+The OpenAI plugin package for [Busymate AI](https://busymate.ai?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-plugin-openai). It is the package for listing Busymate AI in OpenAI's plugin directory for **ChatGPT and Codex**, connected to the Busymate AI MCP server at `https://busymate.ai/mcp/openai`, with two skills (inbox triage, knowledge answers).
+
+The plugin connects to `https://busymate.ai/mcp/openai`: the one Busymate AI server, served as the OpenAI app's strict projection. Any connection there, ChatGPT or Codex, is offered only the 14 app tools, and each returns only its allowlisted fields (`review/tools.json` → `dataReturned`), disclosed at https://busymate.ai/apps/privacy. `node scripts/scan-live.mjs` compares the live server with `review/tools.json`. Submission status: [docs/submission-checklist.md](docs/submission-checklist.md).
 
 ## What is in this repo
 
@@ -36,6 +40,17 @@ BUSYMATE_MCP_TOKEN=... node scripts/scan-live.mjs   # live profile vs declared t
 scripts/package.sh                            # dist/busymate-ai-openai-plugin-<version>.zip
 ```
 
-## Sibling repos
+## Part of Busymate AI
 
-One repo per directory: `busymate-ai-plugin-openai` (this one), `busymate-ai-plugin-anthropic`, and later ones follow the same `busymate-ai-plugin-<vendor>` pattern.
+[Busymate AI](https://busymate.ai?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-plugin-openai) gives a business its own AI assistant. It answers customers on the website, in messaging apps, by email and inside the business's own apps, and hands over to a person when one is needed. The product itself is closed source; these are its public repositories:
+
+- **Start here:** [busymate-ai](https://github.com/serebano/busymate-ai), with what the product is, issues and discussions
+- **SDKs:** [Web](https://github.com/serebano/busymate-ai-sdk-web) · [iOS](https://github.com/serebano/busymate-ai-sdk-ios) · [Android](https://github.com/serebano/busymate-ai-sdk-android) · [macOS](https://github.com/serebano/busymate-ai-sdk-macos) · [Windows](https://github.com/serebano/busymate-ai-sdk-windows) · [Linux](https://github.com/serebano/busymate-ai-sdk-linux) · [Electron](https://github.com/serebano/busymate-ai-sdk-electron) · [Tauri](https://github.com/serebano/busymate-ai-sdk-tauri) · [Verify](https://github.com/serebano/busymate-ai-sdk-verify)
+- **Plugins for AI apps:** [Claude](https://github.com/serebano/busymate-ai-plugin-anthropic) · **ChatGPT and Codex** (this one)
+- **Integrations and apps:** [Shopify app](https://github.com/serebano/busymate-ai-connector-shopify) · [Desktop app downloads](https://github.com/serebano/busymate-ai-desktop)
+
+[Documentation](https://busymate.ai/docs?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-plugin-openai) · [SDK overview](https://busymate.ai/docs/guides/sdks?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-plugin-openai) · [Report a problem](https://github.com/serebano/busymate-ai/issues/new/choose)
+
+## License
+
+[MIT](LICENSE)
